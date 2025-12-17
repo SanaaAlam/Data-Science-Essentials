@@ -1,0 +1,1 @@
+Welcome to the Data Science Essentials repository! This space is dedicated to exploring how Excel can be used as a powerful tool for data science fundamentals. It contains practice files, and mini-projects that demonstrate how to clean, analyze, and visualize data using Excel.
